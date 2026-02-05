@@ -30,6 +30,16 @@ libmail-mbox-messageparser-perl libjson-perl libwww-perl unzip
 - For PostgreSQL: `libdbd-pg-perl`
 - For Oauth2: `liblwp-protocol-https-perl libencode-perl libtime-piece-mysql-perl`
 
+### Meta package for Debian dependencies
+
+```
+sudo apt install equivs
+cd docs/debian
+equivs-build control
+sudo dpkg --install open-report-parser-deps-mysql_0.1_all.deb
+sudo apt install --fix-broken
+```
+
 ## on Fedora (Fedora 23)
 
 ```
